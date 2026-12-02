@@ -1,0 +1,6 @@
+/data/admin.json  /404                            404!
+/netlify/*        /404                            404!
+/package.json     /404                            404!
+/netlify.toml     /404                            404!
+/api/*            /.netlify/functions/api/:splat  200!
+/*                /index.html                     200
